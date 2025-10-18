@@ -1,0 +1,32 @@
+---
+project:
+  name: test-task-manager
+  version: 0.1.0
+  description: "TBD - set by Data Gatherer"
+  created: 2025-10-18T08:50:37Z
+
+organization:
+  team: "TBD"
+  owner: "TBD"
+  stakeholders: []
+
+deployment:
+  environments:
+    - name: development
+      url: http://localhost:3000
+    - name: staging
+      url: https://staging.example.com
+    - name: production
+      url: https://app.example.com
+
+asf:
+  version: 3.0
+  framework_location: .asf-system
+  artifact_location: .artifacts
+  governance_enforced: true
+
+quality_thresholds:
+  test_coverage_minimum: 0.80
+  test_pass_rate_minimum: 1.0
+  code_review_required: true
+  performance_acceptable_ms: 1000
